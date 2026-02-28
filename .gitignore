@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+gsplit/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data (VERY IMPORTANT)
+data/raw_images/
+outputs/
+
+# COLMAP artifacts
+*.db
+*.ply
+
+# Temporary files
+temp/
+.gitignore
+/reference.md
+/rough.py
