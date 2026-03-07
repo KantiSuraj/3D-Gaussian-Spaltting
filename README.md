@@ -232,4 +232,3 @@ This project is designed as a **learning-first implementation** to deeply unders
 * Multi-view reconstruction
 * Neural rendering pipelines
 
-If you're building this from scratch — you're on the right path.
